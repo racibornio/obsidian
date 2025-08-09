@@ -1,0 +1,279 @@
+{
+  "main": {
+    "id": "f865d8fdcfa6a128",
+    "type": "split",
+    "children": [
+      {
+        "id": "5aa7c51c59930be3",
+        "type": "tabs",
+        "dimension": 62.68248175182482,
+        "children": [
+          {
+            "id": "a6ebbfa9849454f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data engineering/Data warehouse.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data warehouse"
+            }
+          },
+          {
+            "id": "f1edf81b563e717c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data engineering/Data warehouse.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data warehouse"
+            }
+          },
+          {
+            "id": "b3eaed3a1d4c36d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data engineering/Data warehouse.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data warehouse"
+            }
+          },
+          {
+            "id": "2ffdcd0d6dea19e4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PostgresSQL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PostgresSQL"
+            }
+          },
+          {
+            "id": "ea1116c408ece421",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DataOps/Enterprise Data Pipeline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Enterprise Data Pipeline"
+            }
+          },
+          {
+            "id": "07cc6713aebccd10",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "venv in Python.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "venv in Python"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "e2f419be3755bb5a",
+        "type": "tabs",
+        "dimension": 37.31751824817518,
+        "children": [
+          {
+            "id": "219a53cb428d0770",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "95e1a9b3e6b2b895",
+    "type": "split",
+    "children": [
+      {
+        "id": "337a7e9f08df4e95",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94a9338faced34bc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "921a407d798c60d8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ece2547b93f86c4c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "abcc4189c8b9f1c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "b4a0ba0b12e18b54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea25f97ccaf3b2b9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "WSL & SQL.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for WSL & SQL"
+            }
+          },
+          {
+            "id": "db679eca18ac8ec8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "WSL & SQL.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from WSL & SQL"
+            }
+          },
+          {
+            "id": "d6974314ff6d8d7c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8077d8cbb9ca3581",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "WSL & SQL.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of WSL & SQL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "07cc6713aebccd10",
+  "lastOpenFiles": [
+    "Data engineering/Airflow.md",
+    "venv in Python.md",
+    "artykuł.md",
+    "WSL & SQL.md",
+    "Powłoki.md",
+    "PostgresSQL.md",
+    "Pasted image 20250731134146.png",
+    "DataOps/Plan 12 tyg..md",
+    "DataOps",
+    "DataOps/Enterprise Data Pipeline.md",
+    "Kubernetes.md",
+    "Data engineering/Data modeling.md",
+    "Data engineering/DE vs. DS.md",
+    "Data engineering/Data warehouse.md",
+    "Data engineering",
+    "Welcome.md"
+  ]
+}
